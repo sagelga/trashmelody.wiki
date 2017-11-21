@@ -1,4 +1,4 @@
-<img src="http://git.nyancode.io/z/trashmelody/raw/develop/core/assets/splash-logo.png" width="50%" align="center"/>
+<img src="https://github.com/sagelga/trashmelody/blob/master/core/assets/splash-logo.png?raw=true" width="50%" align="center"/>
 
 ยินดีต้อนรับเข้าสู่หน้า Wiki ของเกม TrashMelody <br>
 ในนี้ ท่านสามารถเข้าไปอ่านหรือแก้ปัญหาของเกมได้บน Wiki นี้
