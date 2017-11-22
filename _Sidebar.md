@@ -30,3 +30,4 @@
 6. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/wiki/KM-Integrations) <br>การใช้งาน Knowledge Management ในการพัฒนา
 7. [Object Oriented Integrations](https://github.com/sagelga/trashmelody/wiki/OO-Integrations) <br>การใช้งานหลักการ OO ในการพัฒนา
 8. [Repository Usage](https://github.com/sagelga/trashmelody/wiki/Repository) <br>การใช้งาน Repository ให้เป็นประโยชน์
+9. [Statistics](https://github.com/sagelga/trashmelody/wiki/Statistics) สถิติของโค้ดเกม
