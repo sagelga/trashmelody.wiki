@@ -15,38 +15,37 @@ please fork this repository to make this game feels like yours. (Under the licen
 
 # Table of Contents สารบัญ
 ## Project Report รายงานของเกม
-1. [Project Report รายงานเกม](Project Report)
+1. [Project Report](https://github.com/sagelga/trashmelody/blob/master/Object%20Oriented%20Programming%20Project%20Report.pdf) รายงานเกม
 
 ## User Basics พื้นฐานของเกม
-1. [Introduction and Origin](Basics/Introduction) ที่มาและการแนะนำเกม
-2. [Game requirements](Basics/Game Requirement) ความต้องการของโปรแกรม
-3. [Starting up game](Basics/Getting Started) เรื่มเล่นเกม
-4. [Controls and movements](Basics/Game Controls) วิธีการควบคุม
-5. [Gameplay rules](Basics/Game Rule) กฎในการเล่น
-6. [Game Objectives](Basics/Game Objectives) เป้าหมายของเกม
-7. [Trash Classification](Basics/Trash Classification) การแยกขยะ
-8. [Song List](Basics/Song List) รายชื่อเพลง
-9. [Trash Collection](Basics/Trash Collection) คอลเล็กชั่นขยะ
+1. [Introduction and Origin](https://github.com/sagelga/trashmelody/wiki/Introduction) ที่มาและการแนะนำเกม
+2. [Game requirements](https://github.com/sagelga/trashmelody/wiki/Game-Requirement) ความต้องการของโปรแกรม
+3. [Starting up game](https://github.com/sagelga/trashmelody/wiki/Getting-Started) เรื่มเล่นเกม
+4. [Controls and movements](https://github.com/sagelga/trashmelody/wiki/Game-Controls) วิธีการควบคุม
+5. [Gameplay rules](https://github.com/sagelga/trashmelody/wiki/Game-Rule) กฎในการเล่น
+6. [Game Objectives](https://github.com/sagelga/trashmelody/wiki/Game-Objectives) เป้าหมายของเกม
+7. [Trash Classification](https://github.com/sagelga/trashmelody/wiki/Trash-Classification) การแยกขยะ
+8. [Song List](https://github.com/sagelga/trashmelody/wiki/Song-List) รายชื่อเพลง
+9. [Trash Collection](https://github.com/sagelga/trashmelody/wiki/Trash-Collection) คอลเล็กชั่นขยะ
 
 ## Development Background ด้านหลังการพัฒนาเกม
-1. [Package Structure](Developer/Package Structure) การจัดกลุ่ม Package
-2. [Inheritance](Developer/Inheritance) การสืบทอดของโปรแกรม
-3. [Game Assets](Developer/Game Assets) ทรัพยากรของเกม
-4. [Administration with BeatMaps + Core Game](Developer/Beat Maps) การดูแล BeatMaps และตัวเกมหลัก
-5. [Settings and High Score](Developer/Settings) ข้อมูลการตั้งค่า และ คะแนน
-6. [Troubleshooting Problems](Developer/Troubleshooting) การแก้ปัญหาเบื้องต้น
-7. [Game Designs](Developer/Designs) ดีไซน์ของตัวเกม
+1. [Package Structure](https://github.com/sagelga/trashmelody/wiki/Package-Structure) การจัดกลุ่ม Package
+2. [Inheritance](https://github.com/sagelga/trashmelody/wiki/Inheritance) การสืบทอดของโปรแกรม
+3. [Game Assets](https://github.com/sagelga/trashmelody/wiki/Game-Assets) ทรัพยากรของเกม
+4. [Administration with BeatMaps + Core Game](https://github.com/sagelga/trashmelody/wiki/Beat-Maps) การดูแล Beat Map และตัวเกมหลัก
+5. [Settings and High Score](https://github.com/sagelga/trashmelody/wiki/Settings) ข้อมูลการตั้งค่า และ คะแนน
+6. [Troubleshooting Problems](https://github.com/sagelga/trashmelody/wiki/Troubleshooting) การแก้ปัญหาเบื้องต้น
+7. [Game Designs](https://github.com/sagelga/trashmelody/wiki/Designs) ดีไซน์ของตัวเกม
 
 ## Other อื่นๆ
-1. [Team members](Others/Team Members) รายชื่อคนในกลุ่ม
-2. [Use of Open Source Software](Others/Open Source Software) การใช้งานซอฟต์แวร์โอเพ่นซอร์สในตัวเกม
-3. [Development tools](Others/Development Tools) อุปกรณ์ในการพัฒนา
-4. [Future Developments](Others/Future Development) การพัฒนาต่อ
-5. [Developer's Development Scheme](Others/Development Scheme) วิธีการทำงานและพัฒนาของผู้พัฒนา
-6. [Knowledge Management Integrations](Others/KM Integrations) การใช้งาน Knowledge Management ในการพัฒนา
-7. [LibGDX Integrations](Others/LibGDX Integrations)การใช้งาน LibGDX ในการพัฒนา
-8. [Object Oriented Integrations](Others/OO Integrations) การใช้งานหลักการ OO ในการพัฒนา
-9. [Repository Usage](Others/Repository) การใช้งาน Repository ให้เป็นประโยชน์
+1. [Team members](https://github.com/sagelga/trashmelody/wiki/Team-Members) รายชื่อคนในกลุ่ม
+2. [Use of Open Source Software](https://github.com/sagelga/trashmelody/wiki/Open-Source-Software) การใช้งานซอฟต์แวร์โอเพ่นซอร์สในตัวเกม
+3. [Development tools](https://github.com/sagelga/trashmelody/wiki/Development-Tools) อุปกรณ์ในการพัฒนา
+4. [Future Developments](https://github.com/sagelga/trashmelody/wiki/Future-Development) การพัฒนาต่อ
+5. [Developer's Development Scheme](https://github.com/sagelga/trashmelody/wiki/Development-Scheme) วิธีการทำงานและพัฒนาของผู้พัฒนา
+6. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/wiki/KM-Integrations) การใช้งาน Knowledge Management ในการพัฒนา
+7. [Object Oriented Integrations](https://github.com/sagelga/trashmelody/wiki/OO-Integrations) การใช้งานหลักการ OO ในการพัฒนา
+8. [Repository Usage](https://github.com/sagelga/trashmelody/wiki/Repository) การใช้งาน Repository ให้เป็นประโยชน์
 
 ---
 <p align="center">เกมนี้เป็นโปรแกรม Open Source ท่านสามารถเข้าไปอ่านข้อกำหนดของเราได้ที่ `LICENSE.md`<br>
