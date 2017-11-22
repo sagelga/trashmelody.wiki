@@ -46,12 +46,3 @@ please fork this repository to make this game feels like yours. (Under the licen
 6. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/wiki/KM-Integrations) การใช้งาน Knowledge Management ในการพัฒนา
 7. [Object Oriented Integrations](https://github.com/sagelga/trashmelody/wiki/OO-Integrations) การใช้งานหลักการ OO ในการพัฒนา
 8. [Repository Usage](https://github.com/sagelga/trashmelody/wiki/Repository) การใช้งาน Repository ให้เป็นประโยชน์
-
----
-<p align="center">เกมนี้เป็นโปรแกรม Open Source ท่านสามารถเข้าไปอ่านข้อกำหนดของเราได้ที่ `LICENSE.md`<br>
-This game was created as Open Sourced project. Please read our `LICENSE.md` to learn more</p>
-
----
-รายงานประเภท Wiki นี้เป็นส่วนหนึ่งของรายวิชาดังต่อไปนี้
-- การสร้างโปรแกรมเชิงอ็อบเจกต์ (Object Oriented Programming) รหัส 06016211
-- การจัดการความรู้ (Knowledge Management) รหัส 90306006
