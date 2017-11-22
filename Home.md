@@ -46,3 +46,4 @@ please fork this repository to make this game feels like yours. (Under the licen
 6. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/wiki/KM-Integrations) การใช้งาน Knowledge Management ในการพัฒนา
 7. [Object Oriented Integrations](https://github.com/sagelga/trashmelody/wiki/OO-Integrations) การใช้งานหลักการ OO ในการพัฒนา
 8. [Repository Usage](https://github.com/sagelga/trashmelody/wiki/Repository) การใช้งาน Repository ให้เป็นประโยชน์
+9. [Statistics](https://github.com/sagelga/trashmelody/wiki/Statistics) สถิติของโค้ดเกม
