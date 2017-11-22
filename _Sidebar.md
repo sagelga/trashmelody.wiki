@@ -1,7 +1,7 @@
-### Project Report
+## Project Report
 1. [Project Report](https://github.com/sagelga/trashmelody/blob/master/Object%20Oriented%20Programming%20Project%20Report.pdf) รายงานเกม
 
-### User Basics พื้นฐานของเกม
+## User Basics พื้นฐานของเกม
 1. [Introduction and Origin](https://github.com/sagelga/trashmelody/wiki/Introduction) ที่มาและการแนะนำเกม
 2. [Game requirements](https://github.com/sagelga/trashmelody/wiki/Game-Requirement) ความต้องการของโปรแกรม
 3. [Starting up game](https://github.com/sagelga/trashmelody/wiki/Getting-Started) เรื่มเล่นเกม
@@ -12,7 +12,7 @@
 8. [Song List](https://github.com/sagelga/trashmelody/wiki/Song-List) รายชื่อเพลง
 9. [Trash Collection](https://github.com/sagelga/trashmelody/wiki/Trash-Collection) คอลเล็กชั่นขยะ
 
-### Development Background ด้านหลังการพัฒนาเกม
+## Development Background ด้านหลังการพัฒนาเกม
 1. [Package Structure](https://github.com/sagelga/trashmelody/wiki/Package-Structure) การจัดกลุ่ม Package
 2. [Inheritance](https://github.com/sagelga/trashmelody/wiki/Inheritance) การสืบทอดของโปรแกรม
 3. [Game Assets](https://github.com/sagelga/trashmelody/wiki/Game-Assets) ทรัพยากรของเกม
@@ -21,7 +21,7 @@
 6. [Troubleshooting Problems](https://github.com/sagelga/trashmelody/wiki/Troubleshooting) การแก้ปัญหาเบื้องต้น
 7. [Game Designs](https://github.com/sagelga/trashmelody/wiki/Designs) ดีไซน์ของตัวเกม
 
-### Other อื่นๆ
+## Other อื่นๆ
 1. [Team members](https://github.com/sagelga/trashmelody/wiki/Team-Members) รายชื่อคนในกลุ่ม
 2. [Use of Open Source Software](https://github.com/sagelga/trashmelody/wiki/Open-Source-Software) การใช้งานซอฟต์แวร์โอเพ่นซอร์สในตัวเกม
 3. [Development tools](https://github.com/sagelga/trashmelody/wiki/Development-Tools) อุปกรณ์ในการพัฒนา
