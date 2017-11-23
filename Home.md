@@ -16,7 +16,7 @@ please fork this repository to make this game feels like yours. (Under the licen
 # Table of Contents สารบัญ
 ## Project Report รายงานของเกม
 1. [Project Report](https://github.com/sagelga/trashmelody/blob/master/Object%20Oriented%20Programming%20Project%20Report.pdf) รายงานเกม
-2. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/wiki/KM-Integrations) การใช้งาน Knowledge Management ในการพัฒนา
+2. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/blob/master/Knowledge%20Management%20Project%20Report.pdf) การใช้งาน Knowledge Management ในการพัฒนา
 
 ## User Basics พื้นฐานของเกม
 1. [Introduction and Origin](https://github.com/sagelga/trashmelody/wiki/Introduction) ที่มาและการแนะนำเกม
