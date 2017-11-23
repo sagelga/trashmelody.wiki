@@ -16,6 +16,7 @@ please fork this repository to make this game feels like yours. (Under the licen
 # Table of Contents สารบัญ
 ## Project Report รายงานของเกม
 1. [Project Report](https://github.com/sagelga/trashmelody/blob/master/Object%20Oriented%20Programming%20Project%20Report.pdf) รายงานเกม
+2. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/wiki/KM-Integrations) การใช้งาน Knowledge Management ในการพัฒนา
 
 ## User Basics พื้นฐานของเกม
 1. [Introduction and Origin](https://github.com/sagelga/trashmelody/wiki/Introduction) ที่มาและการแนะนำเกม
@@ -43,7 +44,6 @@ please fork this repository to make this game feels like yours. (Under the licen
 3. [Development tools](https://github.com/sagelga/trashmelody/wiki/Development-Tools) อุปกรณ์ในการพัฒนา
 4. [Future Developments](https://github.com/sagelga/trashmelody/wiki/Future-Development) การพัฒนาต่อ
 5. [Developer's Development Scheme](https://github.com/sagelga/trashmelody/wiki/Development-Scheme) วิธีการทำงานและพัฒนาของผู้พัฒนา
-6. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/wiki/KM-Integrations) การใช้งาน Knowledge Management ในการพัฒนา
-7. [Object Oriented Integrations](https://github.com/sagelga/trashmelody/wiki/OO-Integrations) การใช้งานหลักการ OO ในการพัฒนา
-8. [Repository Usage](https://github.com/sagelga/trashmelody/wiki/Repository) การใช้งาน Repository ให้เป็นประโยชน์
-9. [Statistics](https://github.com/sagelga/trashmelody/wiki/Statistics) สถิติของโค้ดเกม
+6. [Object Oriented Integrations](https://github.com/sagelga/trashmelody/wiki/OO-Integrations) การใช้งานหลักการ OO ในการพัฒนา
+7. [Repository Usage](https://github.com/sagelga/trashmelody/wiki/Repository) การใช้งาน Repository ให้เป็นประโยชน์
+8. [Statistics](https://github.com/sagelga/trashmelody/wiki/Statistics) สถิติของโค้ดเกม
