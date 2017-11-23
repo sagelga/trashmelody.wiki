@@ -1,7 +1,7 @@
 # ตารางการสืบทอดของคลาส
 
 ## การสืบทอดของหน้า Screen ทั่วไป
-![](../Assets/Screenshot 2017-11-18 19.36.38.png)
+![](../Assets/Screenshot%202017-11-18%2019.36.38.png)
 <p align="center">กราฟแสดงการสืบทอดของหน้า Screen ทั่วไป</p>
 
 จะเห็นได้ว่า หน้า Lazy Screen ที่มีหน้าที่เป็น Abstract Class นั้นสืบทอดมาให้กับ Screen ทุกตัว<br>
@@ -25,10 +25,10 @@ public interface Screen {
 
 ซึ่งมีหน้าที่การทำงานที่แตกต่างกัน และการทำงานที่แตกต่างกันอีกด้วย
 
-![](../Assets/Screenshot 2017-11-18 19.38.54.png)
+![](../Assets/Screenshot%202017-11-18%2019.38.54.png)
 <p align="center">กราฟแสดงการสืบทอดของหน้า Screen และ Class หลักที่เกี่ยวข้อง</p>
 
-![](../Assets/Screenshot 2017-11-18 19.57.02.png)
+![](../Assets/Screenshot%202017-11-18%2019.57.02.png)
 <p align="center">กราฟแสดงการสืบทอด Class และการเรียก Method ของหน้า UI เกม (Screen)</p>
 
 
