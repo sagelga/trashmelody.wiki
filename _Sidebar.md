@@ -1,5 +1,6 @@
 ## Project Report
 1. [Project Report](https://github.com/sagelga/trashmelody/blob/master/Object%20Oriented%20Programming%20Project%20Report.pdf) <br>รายงานเกม
+2. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/blob/master/Knowledge%20Management%20Project%20Report.pdf)<br> การใช้งาน Knowledge Management ในการพัฒนา
 
 ## User Basics พื้นฐานของเกม
 1. [Introduction and Origin](https://github.com/sagelga/trashmelody/wiki/Introduction) <br>ที่มาและการแนะนำเกม
