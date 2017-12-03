@@ -28,7 +28,7 @@
 3. [Development tools](https://github.com/sagelga/trashmelody/wiki/Development-Tools) <br>อุปกรณ์ในการพัฒนา
 4. [Future Developments](https://github.com/sagelga/trashmelody/wiki/Future-Development) <br>การพัฒนาต่อ
 5. [Developer's Development Scheme](https://github.com/sagelga/trashmelody/wiki/Development-Scheme) <br>วิธีการทำงานและพัฒนาของผู้พัฒนา
-6. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/wiki/KM-Integrations) <br>การใช้งาน Knowledge Management ในการพัฒนา
+6. [Knowledge Management Integrations](https://github.com/sagelga/trashmelody/blob/develop/Knowledge%20Management%20Project%20Report.pdf) <br>การใช้งาน Knowledge Management ในการพัฒนา
 7. [Object Oriented Integrations](https://github.com/sagelga/trashmelody/wiki/OO-Integrations) <br>การใช้งานหลักการ OO ในการพัฒนา
 8. [Repository Usage](https://github.com/sagelga/trashmelody/wiki/Repository) <br>การใช้งาน Repository ให้เป็นประโยชน์
 9. [Statistics](https://github.com/sagelga/trashmelody/wiki/Statistics)<br> สถิติของโค้ดเกม
